@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Review Your Quote — RK Tablecloths</title>
+<meta name="description" content="Review the patterns you've added to your quote list and submit a request to RK Tablecloths.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-row">
+    <a href="index.html" class="wordmark" data-od-id="site-logo">
+      <span class="mark">R<span class="k">K</span></span>
+      <span class="tag">House of Fine Table Linens</span>
+    </a>
+    <nav class="main-nav" id="main-nav" data-od-id="main-nav">
+      <a href="our-story.html">Our Story</a>
+      <a href="collections.html">Collections</a>
+      <a href="wedding-simcha.html">Wedding &amp; Celebrations</a>
+      <a href="lookbook.html">Lookbook</a>
+      <a href="how-to-order.html">How to Order</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-tel" href="tel:+19177485754" data-od-id="header-phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.9 21 3 13.1 3 3.9c0-.6.4-1 1-1H8c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8Z"/></svg>
+        <span class="tel-label">(917) 748-5754</span>
+      </a>
+      <button class="btn-icon cart-btn js-cart-toggle" aria-label="Open your quote list" data-od-id="cart-toggle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h2l1.6 10.6a2 2 0 0 0 2 1.7h8.2a2 2 0 0 0 2-1.6L21 8H7"/><circle cx="10" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>
+        <span class="cart-badge">0</span>
+      </button>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" data-od-id="nav-toggle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section--tight" style="padding-top:clamp(48px,7vw,72px); padding-bottom:0;" data-od-id="quote-review-hero">
+    <div class="container">
+      <span class="eyebrow">Quick Quote</span>
+      <h1 class="h1" style="margin-top:16px;">Review your quote list.</h1>
+      <p class="lede" style="margin-top:12px;">This is a request, not an invoice — a consultant confirms sizing and pricing within 48–72 hours.</p>
+    </div>
+  </section>
+
+  <section class="section" data-od-id="quote-review-body">
+    <div class="container grid-2" style="align-items:flex-start; grid-template-columns:1.4fr 1fr;">
+
+      <div class="reveal" data-od-id="quote-review-list">
+        <div class="flex-between" style="margin-bottom:8px;">
+          <h2 style="margin:0; font-size:22px;">Items</h2>
+          <span class="caption" id="qr-count">0 items</span>
+        </div>
+        <hr class="rule">
+        <div id="qr-items"></div>
+        <div id="qr-empty" class="empty-cart" style="text-align:left; padding:40px 0;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" style="margin:0 0 16px;"><path d="M4 4h2l1.6 10.6a2 2 0 0 0 2 1.7h8.2a2 2 0 0 0 2-1.6L21 8H7"/><circle cx="10" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>
+          <p>Your quote list is empty.</p>
+          <a href="collections.html" class="btn btn-secondary" style="margin-top:12px; display:inline-flex;">Browse Collections</a>
+        </div>
+      </div>
+
+      <div class="reveal card" style="padding:30px; position:sticky; top:100px;" data-od-id="quote-review-form-card">
+        <h2 style="font-size:20px; margin-bottom:6px;">Submit Your Request</h2>
+        <p class="small muted" style="margin-bottom:20px;">We'll follow up by phone or email — whichever you prefer.</p>
+        <form data-mock-submit="#qr-confirm" data-clear-cart="true" id="qr-form">
+          <div class="field"><label for="qr-name">Full Name</label><input id="qr-name" type="text" required></div>
+          <div class="field-row">
+            <div class="field"><label for="qr-email">Email</label><input id="qr-email" type="email" required></div>
+            <div class="field"><label for="qr-phone">Phone</label><input id="qr-phone" type="tel" required></div>
+          </div>
+          <div class="field"><label for="qr-contact-pref">Preferred Contact Method</label>
+            <select id="qr-contact-pref"><option>Phone Call</option><option>Email</option><option>WhatsApp</option></select>
+          </div>
+          <div class="field"><label for="qr-notes">Notes (optional)</label><textarea id="qr-notes" placeholder="Event date, quantities, custom sizing…"></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;" id="qr-submit-btn">Submit Quote Request</button>
+          <p class="caption" style="margin-top:12px; text-align:center;">Response within 48–72 hours.</p>
+        </form>
+        <div id="qr-confirm" hidden style="text-align:center; padding:16px 0;">
+          <span class="icon-badge" style="margin:0 auto 16px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 13l4 4L19 7"/></svg></span>
+          <h3>Quote request sent.</h3>
+          <p class="muted" style="margin-top:8px;">A consultant will reach out within 48–72 hours to confirm pricing and sizing.</p>
+          <a href="collections.html" class="btn btn-secondary" style="margin-top:18px; display:inline-flex;">Continue Browsing</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" data-od-id="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="wordmark" style="margin-bottom:18px;">
+          <span class="mark">R<span class="k">K</span></span>
+          <span class="tag">House of Fine Table Linens</span>
+        </div>
+        <p style="max-width:34ch;">Fine cotton and linen table linens, imported directly from Austria, dressed for everyday dinners and life's biggest celebrations.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li>5025 Old New Utrecht Road<br>Brooklyn, NY 11204</li>
+          <li>118 Harvard Street<br>Lakewood, NJ 08701</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+19177485754">(917) 748-5754</a> — Brooklyn</li>
+          <li><a href="tel:+17327301329">(732) 730-1329</a> — Lakewood</li>
+          <li><a href="mailto:info@rktablecloths.com">info@rktablecloths.com</a></li>
+          <li><a href="https://wa.me/19177485754" target="_blank" rel="noopener">WhatsApp us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="wedding-simcha.html">Wedding &amp; Celebrations</a></li>
+          <li><a href="lookbook.html">Lookbook</a></li>
+          <li><a href="how-to-order.html">How to Order</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 RK Tablecloths. Brooklyn, NY &amp; Lakewood, NJ.</p>
+      <p>Response within 48–72 hours · Custom sizing available</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/quote-cart.js"></script>
+<script src="assets/main.js"></script>
+<script>
+(function () {
+  function render() {
+    var items = window.RKCart.read();
+    var wrap = document.getElementById('qr-items');
+    var empty = document.getElementById('qr-empty');
+    var countEl = document.getElementById('qr-count');
+    var submitBtn = document.getElementById('qr-submit-btn');
+    var totalQty = items.reduce(function (n, i) { return n + i.qty; }, 0);
+    countEl.textContent = totalQty + (totalQty === 1 ? ' item' : ' items');
+    if (!items.length) {
+      wrap.innerHTML = '';
+      empty.hidden = false;
+      if (submitBtn) submitBtn.disabled = true;
+      return;
+    }
+    empty.hidden = true;
+    if (submitBtn) submitBtn.disabled = false;
+    wrap.innerHTML = items.map(function (it) {
+      return '<div class="quote-line" style="padding:22px 0;" data-line="' + it.id + '">' +
+        '<div class="ph ph--' + it.tone + '" style="width:88px;height:88px;"><span class="ph-icon">' + window.RKCart.icon(it.swatch) + '</span></div>' +
+        '<div class="quote-line-body">' +
+        '<div class="name" style="font-size:19px;">' + it.name + '</div>' +
+        '<div class="meta">' + it.category + '</div>' +
+        '<div class="quote-line-foot">' +
+        '<div class="qty-stepper" data-qty-for="' + it.id + '">' +
+        '<button type="button" class="js-qr-down" aria-label="Decrease quantity">&minus;</button><span>' + it.qty + '</span><button type="button" class="js-qr-up" aria-label="Increase quantity">+</button>' +
+        '</div>' +
+        '<button type="button" class="remove-line js-qr-remove" data-id="' + it.id + '">Remove</button>' +
+        '</div></div></div>';
+    }).join('');
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    render();
+    document.getElementById('qr-items').addEventListener('click', function (e) {
+      var up = e.target.closest('.js-qr-up');
+      var down = e.target.closest('.js-qr-down');
+      var rm = e.target.closest('.js-qr-remove');
+      if (up) {
+        var id = up.closest('.quote-line').dataset.line;
+        var it = window.RKCart.read().find(function (i) { return i.id === id; });
+        window.RKCart.updateQty(id, (it ? it.qty : 1) + 1);
+        render();
+      } else if (down) {
+        var id2 = down.closest('.quote-line').dataset.line;
+        var it2 = window.RKCart.read().find(function (i) { return i.id === id2; });
+        if (it2 && it2.qty <= 1) { window.RKCart.remove(id2); } else { window.RKCart.updateQty(id2, (it2 ? it2.qty : 1) - 1); }
+        render();
+      } else if (rm) {
+        window.RKCart.remove(rm.dataset.id);
+        render();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
